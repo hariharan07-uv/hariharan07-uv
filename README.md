@@ -1,6 +1,5 @@
 
-
-**Embedded Systems Developer · Edge AI · Robotics**
+<img src="header.svg" width="100%" alt="Hariharan B: Embedded Systems, Edge AI, Robotics">
 
 ECE undergraduate (2024–2028) at K.S. Rangasamy College of Technology, building firmware and hardware around ESP32, Zephyr RTOS and TinyML.
 
