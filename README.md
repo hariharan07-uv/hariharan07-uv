@@ -1,247 +1,78 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hariharan%20B&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Embedded%20System%20Developer%20%7C%20Edge%20AI%20%7C%20IoT&descAlignY=62&descSize=16"/>
+# Hariharan B
 
-<div align="center">
+**Embedded Systems Developer · Edge AI · Robotics**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Hariharan+B+%F0%9F%91%8B;Embedded+Systems+%7C+Edge+AI+%7C+Robotics;TinyML+on+Zephyr+RTOS+%7C+ESP32+Dev;IIT+Bombay+%26+IIT+Roorkee+Finalist+%F0%9F%8F%86)](https://git.io/typing-svg)
+ECE undergraduate (2024–2028) at K.S. Rangasamy College of Technology, building firmware and hardware around ESP32, Zephyr RTOS and TinyML.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=hariharan07-uv&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/hariharan07-uv)
-[![GitHub followers](https://img.shields.io/github/followers/hariharan07-uv?style=flat-square&color=70a5fd&labelColor=0d1117)](https://github.com/hariharan07-uv?tab=followers)
+🏆 IIT Bombay Safetronics 2025 Grand Finalist · 🔧 Custom PCB to working assistive device · 📍 Namakkal, Tamil Nadu
 
-</div>
+**Open to embedded and firmware internships.**
 
----
-
-## 🧑‍💻 About Me
-
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```python
-class HariharanB:
-    def __init__(self):
-        self.name            = "Hariharan B"
-        self.location        = "Namakkal, Tamil Nadu, India"
-        self.degree          = "B.E. Electronics & Communication Engineering"
-        self.college         = "K.S. Rangasamy College of Technology"
-        self.cgpa            = 8.52 / 10
-        self.stack           = [
-            "ESP32", "Zephyr RTOS", "TinyML", "Edge AI",
-            "C", "Python", "KiCad", "Firebase",
-            "Edge Impulse", "Arduino", "Linux Kernel"
-        ]
-        self.currently_learning = [
-            "Advanced Zephyr RTOS Internals",
-            "RISC-V Embedded Targets",
-            "Embedded Linux (Kali & Ubuntu)",
-            "ROS2 for Robotics",
-        ]
-        self.fun_fact        = "I shipped a tactile learning book for differently-abled users."
-        self.roles           = [
-            "Lead Embedded Software Developer @ NEXYUGA Innovations",
-            "Project Advisor — Embedded @ FlockGuard",
-        ]
-
-    def motto(self):
-        return "Build intelligent hardware-software systems that create real-world impact."
-
-me = HariharanB()
-print(me.motto())
-```
-
-<br clear="right"/>
-
----
-## 🛠️ Tech Stack
-
-<table>
-  <tr>
-    <td><b>🖥️ Languages</b></td>
-    <td>
-      <code>C</code>
-      <code>Python</code>
-      <code>HTML5</code>
-      <code>CSS3</code>
-    </td>
-  </tr>
-  <tr>
-    <td><b>⚙️ Embedded & RTOS</b></td>
-    <td>
-      <code>ESP32</code>
-      <code>Arduino</code>
-      <code>Zephyr RTOS</code>
-      <code>FreeRTOS</code>
-      <code>PlatformIO</code>
-      <code>MATLAB</code>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🤖 AI / ML & Edge</b></td>
-    <td>
-      <code>Edge Impulse</code>
-      <code>TinyML</code>
-      <code>Edge AI</code>
-    </td>
-  </tr>
-  <tr>
-    <td><b>☁️ IoT & Cloud</b></td>
-    <td>
-      <code>Firebase</code>
-      <code>Arduino Cloud</code>
-      <code>Blynk</code>
-      <code>MQTT</code>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🔌 Protocols</b></td>
-    <td>
-      <code>UART</code>
-      <code>SPI</code>
-      <code>I2C</code>
-      <code>PWM</code>
-      <code>GPIO</code>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🖨️ PCB & Hardware</b></td>
-    <td>
-      <code>KiCad</code>
-      <code>Arduino IDE</code>
-      <code>Sensor Interfacing</code>
-      <code>Circuit Debugging</code>
-      <code>Power Management</code>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🤖 Robotics</b></td>
-    <td>
-      <code>Motor Control</code>
-      <code>Autonomous Navigation</code>
-      <code>Embedded Control Systems</code>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🔧 Tools & DevOps</b></td>
-    <td>
-      <code>Git</code>
-      <code>GitHub</code>
-      <code>Linux Kernel</code>
-      <code>VS Code</code>
-      <code>Notion</code>
-    </td>
-  </tr>
-</table>
-
----
-
-## 💼 Work Experience
-
-<details>
-<summary>🏢 <strong>NEXYUGA Innovations Pvt. Ltd.</strong> — Lead Embedded Software Developer & PCB Designer (Intern) | Jan 2026 – Mar 2026 | Namakkal, Tamil Nadu</summary>
-
-<br/>
-
-> `ESP32` `KiCad` `C` `UART` `SPI` `I2C` `PCB Design` `Embedded Audio` `Sensor Integration`
-
-- Sole embedded developer who engineered an **end-to-end tactile learning book** for differently-abled users, featuring multilingual audio assistance and interactive audio-guided modules that improved learning accessibility.
-- Designed, fabricated, and tested a **custom PCB** integrating embedded hardware, sensors, and audio modules — owned the full lifecycle from prototyping through debugging to final product deployment.
-- Delivered a fully functional, **market-ready assistive learning device** by collaborating cross-functionally with engineers and mentors to meet strict product timelines.
-
-</details>
-
-<details>
-<summary>🚀 <strong>FlockGuard</strong> — Project Advisor, Embedded AI & Automation | 2026 - completed | Remote</summary>
-
-<br/>
-
-> `Edge AI` `TinyML` `ESP32` `Embedded Linux` `Firmware Design` `System Architecture`
-
-- Advising on the **architecture and implementation** of a smart monitoring & automation system leveraging embedded AI for intelligent, autonomous surveillance applications.
-- Guiding **hardware selection, firmware design, and Edge AI integration** for the startup's core product development roadmap, steering the team from concept to prototype.
-
-</details>
+[Email](mailto:haribala785@gmail.com) · [LinkedIn](https://linkedin.com/in/hariharan-balakrishnan-401a66329) · [Hackster.io](https://www.hackster.io/haribala785)
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
+| Project | What it is | Built with | Recognition |
+|---|---|---|---|
+| **[Campus X Rover](https://github.com/hariharan07-uv/Campus-X-Rover---Smart-Detection-Dashboard)** | Rover for safety, surveillance and campus mobility | ESP32, TFT, I2C, HTML dashboard | Grand Finalist, IIT Bombay · 2nd Prize, Karpagam |
+| **[Wrist Hand Orthosis](https://github.com/hariharan07-uv/switch-controlled-Wrist-hand-Orthosis)** | Assistive hand support with switch and voice control | ESP32, servo, C | Top 20 All India, CMR Bangalore |
+| **[Quadbot](https://github.com/hariharan07-uv/Quadbot-Quadrobot)** | Autonomous quadruped | ESP32, PCA9685, PWM | |
+| **[Line Follower](https://github.com/hariharan07-uv/Line-Follower)** | PID-controlled line follower | ESP32, C | Competed at IIT Roorkee Cogni 2026 |
+| **[Smart Parking System](https://github.com/hariharan07-uv/Smart-Parking-System-APP)** | Vision-based parking app | ESP32, YOLOv8, Firebase, JS | SRM hackathon entry |
 
-| Project | Stack | Highlights |
-|---------|-------|------------|
-| **[Campus X Rover](https://github.com/hariharan07-uv/Campus-X-Rover---Smart-Detection-Dashboard)** | ESP32 · TFT · I2C · Arduino · HTML | 🏆 IIT Bombay Grand Finalist 2025 |
-| **[Quadbot](https://github.com/hariharan07-uv/Quadbot-Quadrobot)** | ESP32 · PWM · PCA9685 · Arduino | Autonomous quadruped locomotion |
-| **[Line Follower](https://github.com/hariharan07-uv/Line-Follower)** | ESP32 · PID · C · Arduino | IIT Roorkee Cogni 2026 |
-| **[Smart Parking System](https://github.com/hariharan07-uv/Smart-Parking-System-APP)** | ESP32 · Firebase · YOLOv8 · JS | SRM Institute Hackathon |
-| **[Wrist Hand Orthosis](https://github.com/hariharan07-uv/switch-controlled-Wrist-hand-Orthosis)** | ESP32 · Servo · Voice Control · C | SIH · NSCIF Delhi · CMR Bangalore Top 20 |
-
-</div>
+More builds: [6 published hardware projects on Hackster.io](https://www.hackster.io/haribala785)
 
 ---
 
-## 🏅 Achievements
+## 💼 Experience
 
-<div align="center">
+### Lead Embedded Software Developer & PCB Designer (Intern)
+**NEXYUGA Innovations Pvt. Ltd.** · Jan 2026 – Mar 2026 · Namakkal
 
-| 🏆 | Achievement | Details |
-|----|-------------|---------|
-| 🥇 | **Grand Finalist — Safetronics** | IIT Bombay · Dec 2025 · Presented Campus X Rover for safety, surveillance & intelligent campus mobility |
-| 🥈 | **2nd Prize — Campus X Autonomous Rover** | Karpagam Institute of Technology, Coimbatore · Feb 2026 · National level recognition |
-| 🏅 | **Top 20 All India — Hand Mobility Support Using ML** | CMR Institute of Technology, Bangalore · Oct 2025 · Among top 20 teams nationally |
-| 🥈 | **2nd Prize — Floor Cleaning Rover Competition** | SONA College of Technology, Salem · Feb 2025 |
-| 💡 | **Top Ideas — NSCIF Hackathon** | CMPI, Delhi · Mar 2026 · Led 6-member team; recognised for assistive healthcare innovation |
-| 🎖️ | **Smart India Hackathon (SIH) Participant** | Oct 2025 · Led 6-member team to build Wrist Hand Orthosis for differently-abled individuals |
-| 🤖 | **IIT Roorkee Cogni — Line Follower & Soccer Bot** | IIT Roorkee · Mar 2026 · Competed at one of India's premier technical fests |
-| 🌐 | **Smart Parking System Hackathon** | SRM Institute of Science and Technology, Chennai · Oct 2025 |
-| 🎓 | **C-DAC 5-Day IoT Bootcamp** | KSR College of Technology · Nov 2025 · MCUs, Linux, Zigbee, IoT protocols & sensor interfacing |
+- Built a tactile learning book for differently-abled users with multilingual audio guidance, as the sole embedded developer.
+- Designed, fabricated and tested the custom PCB integrating sensors and audio modules.
+- Took the device from prototype through debugging to deployment.
 
-</div>
+### Project Advisor, Embedded AI & Automation
+**FlockGuard** · 2026 · Remote
+
+- Advised on system architecture, hardware selection, firmware design and Edge AI integration for a smart monitoring system, from concept to prototype.
 
 ---
 
-## 🎓 Education & Certifications
+## 🛠️ Tech Stack
 
-<div align="center">
+| Area | Tools |
+|---|---|
+| Languages | C, Python, HTML, CSS |
+| Embedded & RTOS | ESP32, Arduino, Zephyr RTOS, FreeRTOS, PlatformIO |
+| Edge AI | TinyML, Edge Impulse |
+| Protocols & I/O | UART, SPI, I2C, PWM, GPIO, MQTT |
+| Hardware | KiCad, sensor interfacing, power management, circuit debugging |
+| IoT & Tools | Firebase, Arduino Cloud, Blynk, Git, MATLAB |
 
-| Degree | Institution | Year | Score |
-|--------|-------------|------|-------|
-| B.E. Electronics & Communication Engineering | K.S. Rangasamy College of Technology, Namakkal | Aug 2024 – May 2028 | CGPA: 8.52 / 10 |
+---
 
-| Certification | Platform | Details |
-|---------------|----------|---------|
-| C Programming | Infosys Springboard | Fundamentals, memory management & embedded-relevant patterns |
-| Industrial IoT | NPTEL | 12-week course · Score: 69/100 · IoT protocols, SCADA, sensor networks |
+## 🏅 More Achievements
 
-</div>
+- **2nd Prize**, Floor Cleaning Rover Competition, SONA College of Technology (Feb 2025)
+- **Top Ideas**, NSCIF Hackathon, CMPI Delhi (Mar 2026), leading a 6-member team
+- **Smart India Hackathon** participant (Oct 2025), leading a 6-member team
+- **IIT Roorkee Cogni** competitor, line follower and soccer bot (Mar 2026)
 
 ---
 
 ## 🧠 Currently Learning
 
-```
-🔩 Zephyr RTOS Internals       →  Kernel subsystems, device drivers, DTS, West manifests
-🐧 Embedded Linux (Kali & Ubuntu) →  Linux Kernel build, cross-compilation, rootfs
-🤖 FreeRTOS                    →  Task scheduling, queues, semaphores on ESP32
-🧠 Advanced TinyML             →  Model quantisation, pruning, deployment on Cortex-M
-🔒 Embedded Security           →  Secure boot, firmware signing, TrustZone basics
-```
+Zephyr internals (drivers, devicetree, West) · Embedded Linux · RISC-V · ROS 2 · TinyML quantisation and pruning · Secure boot and firmware signing
 
 ---
 
-## 📫 Connect with Me
+## 🎓 Education & Certifications
 
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-haribala785%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haribala785@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hariharan_B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hariharan-balakrishnan-401a66329)
-[![GitHub](https://img.shields.io/badge/GitHub-hariharan07--uv-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hariharan07-uv)
-[![Hackster.io](https://img.shields.io/badge/Hackster.io-haribala785-2E9FE6?style=for-the-badge&logo=hackster&logoColor=white)](https://www.hackster.io/haribala785)
-[![Location](https://img.shields.io/badge/📍_Namakkal,_Tamil_Nadu-India-38BDAE?style=for-the-badge)](https://maps.google.com/?q=Namakkal,Tamil+Nadu)
-
-</div>
-
----
-
-<div align="center">
-  <i>"The best way to predict the future is to build it — one embedded system at a time."</i>
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling"/>
+- **B.E. Electronics & Communication Engineering**, K.S. Rangasamy College of Technology · CGPA 8.52/10
+- **Industrial IoT**, NPTEL (12 weeks)
+- **C Programming**, Infosys Springboard
+- **5-Day IoT Bootcamp**, C-DAC (Nov 2025)
