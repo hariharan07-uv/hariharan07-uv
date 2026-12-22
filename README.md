@@ -1,4 +1,4 @@
-# Hariharan B
+
 
 **Embedded Systems Developer · Edge AI · Robotics**
 
